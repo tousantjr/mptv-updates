@@ -1,8 +1,8 @@
 {
-  "version": "1.3.4",
-  "versionCode": 110500,
-  "apkUrl": "https://github.com/tousantjr/mptv-updates/releases/download/v1.3.4/mptv-1.3.4-tv.apk",
-  "releaseNotes": "MPTV 1.3.4: Added tequilasunrise.online server. Pick it with the new Server button on the login screen. Your login and settings are kept.",
+  "version": "1.3.5",
+  "versionCode": 110600,
+  "apkUrl": "https://github.com/tousantjr/mptv-updates/releases/download/v1.3.5/mptv-1.3.5-tv.apk",
+  "releaseNotes": "MPTV 1.3.5: Fixed login to tequilasunrise.online. MPTV now also finds the right server for your account automatically. Your login and settings are kept.",
   "downloadUrl": "http://is.gd/mptvtv",
-  "sha256": "36d33b01f5db794b0a5e157b2e18503865e251aa6a1121d5f807e2bd2d852acf"
+  "sha256": "4fe5599a1dab92797c1e5532f1d957dab8a720ca01c99004282cb3bcc56f3176"
 }
